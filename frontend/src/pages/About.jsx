@@ -19,7 +19,7 @@ export default function About() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-0">
             <div className="aspect-square md:aspect-auto">
               <img
-                src="https://images.unsplash.com/photo-1742981365880-698cfb84492d?crop=entropy&cs=srgb&fm=jpg&q=85"
+                src="https://customer-assets.emergentagent.com/job_tradesimple/artifacts/tetqkhqd_WhatsApp%20Image%202026-02-07%20at%2011.57.25%20AM.jpeg"
                 alt="Sahil Guglani - Founder"
                 className="w-full h-full object-cover"
                 data-testid="founder-image"
